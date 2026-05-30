@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89410BA7-F608-4479-A6FA-E64653891E4F}|Ui\\Ui.csproj|d:\\current courses\\asp.net mvc core v1\\level 2\\samples\\webapi\\ui\\wwwroot\\modules\\paypal.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{89410BA7-F608-4479-A6FA-E64653891E4F}|Ui\\Ui.csproj|solutionrelative:ui\\wwwroot\\modules\\paypal.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{907552E8-F114-4B7C-B9EC-9EBEBBFD494F}|BL\\BL.csproj|d:\\current courses\\asp.net mvc core v1\\level 2\\samples\\webapi\\bl\\services\\payment\\paypalgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{907552E8-F114-4B7C-B9EC-9EBEBBFD494F}|BL\\BL.csproj|solutionrelative:bl\\services\\payment\\paypalgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0098B6F-97A2-47BC-97EB-FDEC81DD080F}|WebApi\\WebApi.csproj|d:\\current courses\\asp.net mvc core v1\\level 2\\samples\\webapi\\webapi\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0098B6F-97A2-47BC-97EB-FDEC81DD080F}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410BA7-F608-4479-A6FA-E64653891E4F}|Ui\\Ui.csproj|d:\\current courses\\asp.net mvc core v1\\level 2\\samples\\webapi\\ui\\views\\home\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89410BA7-F608-4479-A6FA-E64653891E4F}|Ui\\Ui.csproj|solutionrelative:ui\\views\\home\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410BA7-F608-4479-A6FA-E64653891E4F}|Ui\\Ui.csproj|d:\\current courses\\asp.net mvc core v1\\level 2\\samples\\webapi\\ui\\wwwroot\\modules\\countriesservice.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{89410BA7-F608-4479-A6FA-E64653891E4F}|Ui\\Ui.csproj|solutionrelative:ui\\wwwroot\\modules\\countriesservice.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PayPalGateway.cs",
+              "DocumentMoniker": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\BL\\Services\\Payment\\PayPalGateway.cs",
+              "RelativeDocumentMoniker": "BL\\Services\\Payment\\PayPalGateway.cs",
+              "ToolTip": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\BL\\Services\\Payment\\PayPalGateway.cs",
+              "RelativeToolTip": "BL\\Services\\Payment\\PayPalGateway.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAA7wGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T12:12:08.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\WebApi\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\PaymentController.cs",
+              "ToolTip": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\WebApi\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA8wBsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T12:11:51.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PayPal.js",
+              "DocumentMoniker": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\Ui\\wwwroot\\Modules\\PayPal.js",
+              "RelativeDocumentMoniker": "Ui\\wwwroot\\Modules\\PayPal.js",
+              "ToolTip": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\Ui\\wwwroot\\Modules\\PayPal.js",
+              "RelativeToolTip": "Ui\\wwwroot\\Modules\\PayPal.js",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-08T08:06:44.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CountriesService.js",
+              "DocumentMoniker": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\Ui\\wwwroot\\Modules\\CountriesService.js",
+              "RelativeDocumentMoniker": "Ui\\wwwroot\\Modules\\CountriesService.js",
+              "ToolTip": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\Ui\\wwwroot\\Modules\\CountriesService.js",
+              "RelativeToolTip": "Ui\\wwwroot\\Modules\\CountriesService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-08T08:06:43.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Payment.cshtml",
+              "DocumentMoniker": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\Ui\\Views\\Home\\Payment.cshtml",
+              "RelativeDocumentMoniker": "Ui\\Views\\Home\\Payment.cshtml",
+              "ToolTip": "D:\\Current Courses\\Asp.net mvc core v1\\Level 2\\Samples\\WebApi\\Ui\\Views\\Home\\Payment.cshtml",
+              "RelativeToolTip": "Ui\\Views\\Home\\Payment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T08:06:32.466Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
